@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "terminal-controller"
+name = "iflow-mcp_terminal-controller"
 version = "0.1.9"
 description = "A Model Context Protocol (MCP) server for secure terminal command execution and file system operations"
 readme = "README.md"
@@ -34,3 +34,6 @@ keywords = ["terminal", "mcp", "claude", "command-line"]
 
 [project.scripts]
 terminal_controller = "terminal_controller:main"  # Change hyphen to underscore
+
+[tool.hatch.build.targets.wheel]
+packages = ["terminal_controller.py"]
